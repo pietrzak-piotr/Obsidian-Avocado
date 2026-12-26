@@ -1,8 +1,31 @@
-# Avocado
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
+    <img src="images/logo-light.png" alt="Avocado logo" width="120">
+  </picture>
+</p>
 
-A calm dark theme for Obsidian with avocado green accents and a touch of pit brown. It uses the default Obsidian fonts.
+<h1 align="center">Obsidian Theme: Avocado</h1>
 
-![Avocado theme screenshot](screenshot.png)
+<p align="center">v1.x by <a href="https://github.com/pietrzak-piotr">Piotr Pietrzak</a></p>
+
+<p align="center">A calm, dark Obsidian theme with avocado green accents and a touch of pit brown.<br>It keeps the default Obsidian fonts.</p>
+
+<p align="center">
+  <a href="https://github.com/pietrzak-piotr/Obsidian-Avocado/releases/latest"><img src="https://img.shields.io/github/v/release/pietrzak-piotr/Obsidian-Avocado?color=86A542" alt="Release version"></a>
+  <a href="https://github.com/pietrzak-piotr/Obsidian-Avocado/releases/latest"><img src="https://img.shields.io/github/release-date/pietrzak-piotr/Obsidian-Avocado?color=86A542" alt="Release date"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/pietrzak-piotr/Obsidian-Avocado?color=86A542" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/pietrzak-piotr/Obsidian-Avocado/releases"><b>CHANGES</b></a> ·
+  <a href="#installation"><b>INSTALLATION</b></a> ·
+  <a href="#customization"><b>USAGE</b></a>
+</p>
+
+<p align="center">
+  <a href="images/preview.png"><img src="images/preview.png" alt="Avocado theme screenshot"></a>
+</p>
 
 ## Features
 
