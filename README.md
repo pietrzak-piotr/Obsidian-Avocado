@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pietrzak-piotr/Obsidian-Avocado/releases"><b>CHANGES</b></a> ·
+  <a href="CHANGELOG.md"><b>CHANGES</b></a> ·
   <a href="#installation"><b>INSTALLATION</b></a> ·
   <a href="#customization"><b>USAGE</b></a>
 </p>
