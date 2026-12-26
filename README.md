@@ -41,6 +41,14 @@
 
 Dark mode only.
 
+## Heading level hint
+
+Hover over a heading to see its level (H1–H6) on the left.
+
+<p align="center">
+  <img src="images/heading-hint.gif" alt="Heading level appears on the left when hovering a heading" width="540">
+</p>
+
 ## Installation
 
 ### From Obsidian (once the theme is listed in the community directory)
