@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
-    <img src="images/logo-light.png" alt="Avocado logo" width="120">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pietrzak-piotr/Obsidian-Avocado/main/images/logo-dark.png">
+    <img src="https://raw.githubusercontent.com/pietrzak-piotr/Obsidian-Avocado/main/images/logo-light.png" alt="Avocado logo" width="120">
   </picture>
 </p>
 
 <h1 align="center">Obsidian Theme: Avocado</h1>
 
-<p align="center">Version 1.0.1 by <a href="https://github.com/pietrzak-piotr">Piotr Pietrzak</a></p>
+<p align="center">Version 1.0.2 by <a href="https://github.com/pietrzak-piotr">Piotr Pietrzak</a></p>
 
 <p align="center">A calm, dark Obsidian theme with avocado green accents and a touch of pit brown.<br>It keeps the default Obsidian fonts.</p>
 
@@ -20,7 +20,8 @@
 <p align="center">
   <a href="CHANGELOG.md"><b>CHANGES</b></a> ·
   <a href="#installation"><b>INSTALLATION</b></a> ·
-  <a href="#customization"><b>USAGE</b></a>
+  <a href="#customization"><b>USAGE</b></a> ·
+  <a href="#support"><b>SUPPORT</b></a>
 </p>
 
 <p align="center">
@@ -51,7 +52,7 @@ Hover over a heading to see its level (H1–H6) on the left.
 
 ## Installation
 
-### From Obsidian (once the theme is listed in the community directory)
+### From Obsidian
 
 1. Open **Settings → Appearance**.
 2. Next to **Themes**, select **Manage**.
@@ -68,6 +69,14 @@ Hover over a heading to see its level (H1–H6) on the left.
 The main accent can be changed in **Settings → Appearance → Accent color**.
 
 Other colors are CSS variables at the top of `theme.css`, for example `--av-main`, `--av-sidebar`, `--av-pit` and `--av-paper`. Note that theme updates overwrite your edits, so a CSS snippet is the safer place for them.
+
+## Support
+
+Avocado is free. If you enjoy it, you can buy me a coffee.
+
+<p align="center">
+  <a href="https://ko-fi.com/piotrpietrzak"><img src="https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-86A542?logo=kofi&logoColor=white&style=for-the-badge" alt="Buy me a coffee on Ko-fi"></a>
+</p>
 
 ## Credits
 
