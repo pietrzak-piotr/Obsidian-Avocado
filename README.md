@@ -7,7 +7,7 @@
 
 <h1 align="center">Obsidian Theme: Avocado</h1>
 
-<p align="center">Version 1.0.0 by <a href="https://github.com/pietrzak-piotr">Piotr Pietrzak</a></p>
+<p align="center">Version 1.0.1 by <a href="https://github.com/pietrzak-piotr">Piotr Pietrzak</a></p>
 
 <p align="center">A calm, dark Obsidian theme with avocado green accents and a touch of pit brown.<br>It keeps the default Obsidian fonts.</p>
 

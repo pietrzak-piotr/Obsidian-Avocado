@@ -3,6 +3,12 @@
 All notable changes to the Avocado theme are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-27
+
+### Fixed
+- Removed `!important` and partially supported `text-decoration` properties reported by the Obsidian review.
+- The brown underline now applies to underlined text only, not to links.
+
 ## [1.0.0] - 2026-12-27
 
 ### Added
