@@ -75,7 +75,7 @@ Other colors are CSS variables at the top of `theme.css`, for example `--av-main
 Avocado is free. If you enjoy it, you can buy me a coffee.
 
 <p align="center">
-  <a href="https://ko-fi.com/piotrpietrzak"><img src="https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-86A542?logo=kofi&logoColor=white&style=for-the-badge" alt="Buy me a coffee on Ko-fi"></a>
+  <a href="https://ko-fi.com/piotrpietrzak"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
 </p>
 
 ## Credits

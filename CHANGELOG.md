@@ -3,10 +3,15 @@
 All notable changes to the Avocado theme are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- README uses the Ko-fi GitHub button.
+
 ## [1.0.2] - 2026-12-27
 
 ### Added
-- Ko-fi support link in the README and `fundingUrl` in the manifest.
+- Ko-fi support button in the README and `fundingUrl` in the manifest.
 
 ### Fixed
 - README logo now loads in the Obsidian directory and app.
