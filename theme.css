@@ -274,16 +274,26 @@ body.theme-dark {
 .theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-header:hover::before {
   position: absolute;
   right: 100%;
-  margin-right: 24px; /* leaves room for the fold arrow */
+  margin-right: 22px; /* room for the fold arrow, spaced evenly on both sides */
   white-space: nowrap;
-  top: 50%;
-  transform: translateY(-50%);
+  top: 0;
+  bottom: 0.25em; /* same as the underline padding, so the hint centers on the text */
+  display: flex;
+  align-items: center;
+  line-height: 1;
   font-family: var(--font-monospace);
   font-size: 11px;
   font-weight: 500;
   color: var(--av-muted);
   opacity: 0.8;
   pointer-events: none;
+}
+/* Live Preview: heading lines have extra space above the text, so the hint starts below it */
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-header {
+  padding-top: var(--p-spacing);
+}
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-header:hover::before {
+  top: var(--p-spacing);
 }
 .theme-dark .markdown-rendered h1:hover::before,
 .theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-header-1:hover::before { content: "H1"; }
