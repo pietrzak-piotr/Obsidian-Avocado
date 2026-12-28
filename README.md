@@ -7,7 +7,7 @@
 
 <h1 align="center">Obsidian Theme: Avocado</h1>
 
-<p align="center">Version 1.0.2 by <a href="https://github.com/pietrzak-piotr">Piotr Pietrzak</a></p>
+<p align="center">Version 1.1.0 by <a href="https://github.com/pietrzak-piotr">Piotr Pietrzak</a></p>
 
 <p align="center">A calm, dark Obsidian theme with avocado green accents and a touch of pit brown.<br>It keeps the default Obsidian fonts.</p>
 
@@ -35,7 +35,8 @@
 - Heading level hint (H1-H6) on hover
 - Framed code blocks with a language label
 - Colored bold, italic, highlight, inline code, links and tags
-- Colored checkboxes, list markers and blockquote line
+- Task status icons: open, done, in progress, cancelled, rescheduled, important, question, star
+- Colored list markers and blockquote line
 - Matching graph view colors
 - Styling for the Calendar plugin
 - Follows your accent color

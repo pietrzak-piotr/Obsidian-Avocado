@@ -7,7 +7,7 @@
 ╚═╝  ╚═╝  ╚═══╝   ╚═════╝  ╚═════╝╚═╝  ╚═╝╚═════╝  ╚═════╝
 
    Avocado
-   Version: 1.0.2
+   Version: 1.1.0
    Author: Piotr Pietrzak
 
    Dark theme only. Uses the default Obsidian fonts.
@@ -204,6 +204,94 @@ body.theme-dark .markdown-source-view.mod-cm6 .cm-line .cm-formatting-list.cm-fo
 .theme-dark .markdown-rendered pre.language-rust::before { content: "Rust"; }
 .theme-dark .markdown-rendered pre.language-diff::before { content: "Diff"; }
 .theme-dark .markdown-rendered pre.language-text::before { content: "Text"; }
+
+/* ===== Task statuses ===== */
+body.theme-dark {
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--text-normal);
+}
+
+body.theme-dark input[type="checkbox"].task-list-item-checkbox {
+  --av-task-color: var(--av-flesh);
+  --av-task-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cmask id='m'%3E%3Crect width='24' height='24' fill='white'/%3E%3Cpath d='M7 12.5l3.5 3.5 6.5-7.5' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/mask%3E%3Crect x='1' y='1' width='22' height='22' rx='6' mask='url(%23m)'/%3E%3C/svg%3E");
+  position: relative;
+  border: none;
+  border-radius: 4px;
+  background-color: transparent;
+  box-shadow: none;
+}
+body.theme-dark input[type="checkbox"].task-list-item-checkbox:not(:checked) {
+  border: 1.5px solid var(--av-muted);
+}
+body.theme-dark input[type="checkbox"].task-list-item-checkbox:not(:checked):hover {
+  border-color: var(--av-flesh);
+}
+body.theme-dark input[type="checkbox"].task-list-item-checkbox:checked:hover {
+  background-color: transparent;
+  filter: brightness(1.15);
+}
+body.theme-dark input[type="checkbox"].task-list-item-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background-color: var(--av-task-color);
+  -webkit-mask-image: var(--av-task-icon);
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+}
+
+/* [slash] In progress */
+body.theme-dark :is(li[data-task="/"] > input, li[data-task="/"] > p > input, .HyperMD-task-line[data-task="/"] input, input[data-task="/"])[type="checkbox"].task-list-item-checkbox {
+  --av-task-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='5' fill='none' stroke='black' stroke-width='2'/%3E%3Cpath d='M12 5H8a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h4z'/%3E%3C/svg%3E");
+}
+
+/* [-] Cancelled */
+body.theme-dark :is(li[data-task="-"] > input, li[data-task="-"] > p > input, .HyperMD-task-line[data-task="-"] input, input[data-task="-"])[type="checkbox"].task-list-item-checkbox {
+  --av-task-color: var(--av-muted);
+  --av-task-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h14' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+/* [>] Rescheduled */
+body.theme-dark :is(li[data-task=">"] > input, li[data-task=">"] > p > input, .HyperMD-task-line[data-task=">"] input, input[data-task=">"])[type="checkbox"].task-list-item-checkbox {
+  --av-task-color: var(--av-muted);
+  --av-task-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 3l21 9-21 9 3-7.5 9-1.5-9-1.5z'/%3E%3C/svg%3E");
+}
+
+/* [!] Important */
+body.theme-dark :is(li[data-task="!"] > input, li[data-task="!"] > p > input, .HyperMD-task-line[data-task="!"] input, input[data-task="!"])[type="checkbox"].task-list-item-checkbox {
+  --av-task-color: var(--av-pit);
+  --av-task-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cmask id='m'%3E%3Crect width='24' height='24' fill='white'/%3E%3Cpath d='M12 9v5M12 18v.01' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/mask%3E%3Cg mask='url(%23m)'%3E%3Cpath d='M10.3 3.2a2 2 0 0 1 3.4 0l9 15.3a2 2 0 0 1-1.7 3H3a2 2 0 0 1-1.7-3z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* [?] Question */
+body.theme-dark :is(li[data-task="?"] > input, li[data-task="?"] > p > input, .HyperMD-task-line[data-task="?"] input, input[data-task="?"])[type="checkbox"].task-list-item-checkbox {
+  --av-task-color: var(--av-flesh-pale);
+  --av-task-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cmask id='m'%3E%3Crect width='24' height='24' fill='white'/%3E%3Cpath d='M9 9.3a3 3 0 0 1 5.8 1c0 2-2.8 2.2-2.8 4M12 18v.01' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/mask%3E%3Cg mask='url(%23m)'%3E%3Ccircle cx='12' cy='12' r='11'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* [*] Star */
+body.theme-dark :is(li[data-task="*"] > input, li[data-task="*"] > p > input, .HyperMD-task-line[data-task="*"] input, input[data-task="*"])[type="checkbox"].task-list-item-checkbox {
+  --av-task-color: var(--av-flesh-pale);
+  --av-task-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.5l3.1 6.6 7.2.9-5.3 5 1.4 7.2-6.4-3.6-6.4 3.6 1.4-7.2-5.3-5 7.2-.9z'/%3E%3C/svg%3E");
+}
+
+/* Only cancelled tasks are struck through */
+body.theme-dark :is(li, .HyperMD-task-line)[data-task] {
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--text-normal);
+}
+body.theme-dark :is(li, .HyperMD-task-line)[data-task="-"] {
+  --checklist-done-decoration: line-through;
+  --checklist-done-color: var(--text-faint);
+  text-decoration: line-through;
+  color: var(--text-faint);
+}
 
 /* ===== Text formatting ===== */
 body.theme-dark {
